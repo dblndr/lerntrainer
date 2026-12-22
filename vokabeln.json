@@ -3041,5 +3041,1425 @@
   "seite": 23,
   "thema": "Heftseite 6",
   "status": "ok"
+ },
+ {
+  "id": "v307",
+  "en": "pen",
+  "de": "Füller",
+  "abschnitt": "Unit",
+  "seite": 24,
+  "thema": "Schulmaterial",
+  "status": "ok"
+ },
+ {
+  "id": "v308",
+  "en": "pencil",
+  "de": "Bleistift; Buntstift",
+  "abschnitt": "Unit",
+  "seite": 24,
+  "thema": "Schulmaterial",
+  "status": "ok",
+  "de_alt": [
+   "Bleistift",
+   "Buntstift"
+  ]
+ },
+ {
+  "id": "v309",
+  "en": "pencil-case",
+  "de": "Federmäppchen; Mäppchen",
+  "abschnitt": "Unit",
+  "seite": 24,
+  "thema": "Schulmaterial",
+  "status": "ok",
+  "de_alt": [
+   "Federmäppchen",
+   "Mäppchen"
+  ]
+ },
+ {
+  "id": "v310",
+  "en": "exercise book",
+  "de": "Übungsheft",
+  "abschnitt": "Unit",
+  "seite": 24,
+  "thema": "Schulmaterial",
+  "status": "ok"
+ },
+ {
+  "id": "v311",
+  "en": "ruler",
+  "de": "Lineal",
+  "abschnitt": "Unit",
+  "seite": 24,
+  "thema": "Schulmaterial",
+  "status": "ok"
+ },
+ {
+  "id": "v312",
+  "en": "rubber",
+  "de": "Radiergummi",
+  "abschnitt": "Unit",
+  "seite": 24,
+  "thema": "Schulmaterial",
+  "status": "ok"
+ },
+ {
+  "id": "v313",
+  "en": "uniform",
+  "de": "Uniform",
+  "abschnitt": "Unit",
+  "seite": 24,
+  "thema": "Schulmaterial",
+  "status": "ok"
+ },
+ {
+  "id": "v314",
+  "en": "recording studio",
+  "de": "Aufnahmestudio; Tonstudio",
+  "abschnitt": "Unit",
+  "seite": 24,
+  "thema": "Schulmaterial",
+  "status": "ok",
+  "de_alt": [
+   "Aufnahmestudio",
+   "Tonstudio"
+  ]
+ },
+ {
+  "id": "v315",
+  "en": "tutor",
+  "de": "Klassenlehrer/-in",
+  "abschnitt": "Unit",
+  "seite": 24,
+  "thema": "Schulmaterial",
+  "status": "ok",
+  "de_alt": [
+   "Klassenlehrer/-in",
+   "Klassenlehrer",
+   "Klassenlehrerin"
+  ]
+ },
+ {
+  "id": "v316",
+  "en": "classroom",
+  "de": "Klassenzimmer",
+  "abschnitt": "Unit",
+  "seite": 24,
+  "thema": "Schulmaterial",
+  "status": "ok"
+ },
+ {
+  "id": "v317",
+  "en": "classmate",
+  "de": "Klassenkamerad/-in; Mitschüler/-in",
+  "abschnitt": "Unit",
+  "seite": 24,
+  "thema": "Schulmaterial",
+  "status": "ok",
+  "de_alt": [
+   "Klassenkamerad/-in",
+   "Klassenkamerad",
+   "Klassenkameradin",
+   "Mitschüler/-in",
+   "Mitschüler",
+   "Mitschülerin"
+  ]
+ },
+ {
+  "id": "v318",
+  "en": "to have got",
+  "de": "besitzen; haben",
+  "abschnitt": "Unit",
+  "seite": 24,
+  "thema": "Schulmaterial",
+  "status": "ok",
+  "de_alt": [
+   "besitzen",
+   "haben"
+  ]
+ },
+ {
+  "id": "v319",
+  "en": "question",
+  "de": "Frage",
+  "abschnitt": "Unit",
+  "seite": 24,
+  "thema": "Schulmaterial",
+  "status": "ok"
+ },
+ {
+  "id": "v320",
+  "en": "today",
+  "de": "heute",
+  "abschnitt": "Unit",
+  "seite": 24,
+  "thema": "Schulmaterial",
+  "status": "ok"
+ },
+ {
+  "id": "v321",
+  "en": "schoolbag",
+  "de": "Schultasche",
+  "abschnitt": "Unit",
+  "seite": 24,
+  "thema": "Schulmaterial",
+  "status": "ok"
+ },
+ {
+  "id": "v322",
+  "en": "tutor group",
+  "de": "Klasse (in einer englischen Schule)",
+  "abschnitt": "Unit",
+  "seite": 24,
+  "thema": "Schulmaterial",
+  "status": "ok"
+ },
+ {
+  "id": "v323",
+  "en": "Good morning.",
+  "de": "Guten Morgen.",
+  "abschnitt": "Unit",
+  "seite": 25,
+  "thema": "In der Klasse",
+  "status": "ok"
+ },
+ {
+  "id": "v324",
+  "en": "everyone",
+  "de": "jeder; alle",
+  "abschnitt": "Unit",
+  "seite": 25,
+  "thema": "In der Klasse",
+  "status": "ok",
+  "de_alt": [
+   "jeder",
+   "alle"
+  ]
+ },
+ {
+  "id": "v325",
+  "en": "student",
+  "de": "Schüler/-in; Student/-in",
+  "abschnitt": "Unit",
+  "seite": 25,
+  "thema": "In der Klasse",
+  "status": "ok",
+  "de_alt": [
+   "Schüler/-in",
+   "Schüler",
+   "Schülerin",
+   "Student/-in",
+   "Student",
+   "Studentin"
+  ]
+ },
+ {
+  "id": "v326",
+  "en": "to call",
+  "de": "nennen",
+  "abschnitt": "Unit",
+  "seite": 25,
+  "thema": "In der Klasse",
+  "status": "ok"
+ },
+ {
+  "id": "v327",
+  "en": "him",
+  "de": "ihn; ihm",
+  "abschnitt": "Unit",
+  "seite": 25,
+  "thema": "In der Klasse",
+  "status": "ok",
+  "de_alt": [
+   "ihn",
+   "ihm"
+  ]
+ },
+ {
+  "id": "v328",
+  "en": "I like singing and dancing.",
+  "de": "Ich singe und tanze gerne.",
+  "abschnitt": "Unit",
+  "seite": 25,
+  "thema": "In der Klasse",
+  "status": "ok"
+ },
+ {
+  "id": "v329",
+  "en": "to sing",
+  "de": "singen",
+  "abschnitt": "Unit",
+  "seite": 25,
+  "thema": "In der Klasse",
+  "status": "ok"
+ },
+ {
+  "id": "v330",
+  "en": "to dance",
+  "de": "tanzen",
+  "abschnitt": "Unit",
+  "seite": 25,
+  "thema": "In der Klasse",
+  "status": "ok"
+ },
+ {
+  "id": "v331",
+  "en": "project",
+  "de": "Projekt",
+  "abschnitt": "Unit",
+  "seite": 25,
+  "thema": "In der Klasse",
+  "status": "ok"
+ },
+ {
+  "id": "v332",
+  "en": "well",
+  "de": "tja; nun",
+  "abschnitt": "Unit",
+  "seite": 25,
+  "thema": "In der Klasse",
+  "status": "ok",
+  "de_alt": [
+   "tja",
+   "nun"
+  ]
+ },
+ {
+  "id": "v333",
+  "en": "something",
+  "de": "etwas",
+  "abschnitt": "Unit",
+  "seite": 25,
+  "thema": "In der Klasse",
+  "status": "ok"
+ },
+ {
+  "id": "v334",
+  "en": "Wait and see!",
+  "de": "Warte ab!",
+  "abschnitt": "Unit",
+  "seite": 25,
+  "thema": "In der Klasse",
+  "status": "ok"
+ },
+ {
+  "id": "v335",
+  "en": "teacher",
+  "de": "Lehrer/-in",
+  "abschnitt": "Unit",
+  "seite": 25,
+  "thema": "In der Klasse",
+  "status": "ok",
+  "de_alt": [
+   "Lehrer/-in",
+   "Lehrer",
+   "Lehrerin"
+  ]
+ },
+ {
+  "id": "v336",
+  "en": "board",
+  "de": "Tafel",
+  "abschnitt": "Unit",
+  "seite": 25,
+  "thema": "In der Klasse",
+  "status": "ok"
+ },
+ {
+  "id": "v337",
+  "en": "group",
+  "de": "Gruppe; Klasse",
+  "abschnitt": "Unit",
+  "seite": 25,
+  "thema": "In der Klasse",
+  "status": "ok",
+  "de_alt": [
+   "Gruppe",
+   "Klasse"
+  ]
+ },
+ {
+  "id": "v338",
+  "en": "lots (of)",
+  "de": "viel/-e; jede Menge",
+  "abschnitt": "Unit",
+  "seite": 25,
+  "thema": "In der Klasse",
+  "status": "ok",
+  "de_alt": [
+   "viel/-e",
+   "viel",
+   "viele",
+   "jede Menge"
+  ]
+ },
+ {
+  "id": "v339",
+  "en": "office",
+  "de": "Büro",
+  "abschnitt": "Unit",
+  "seite": 26,
+  "thema": "Schule & Alltag",
+  "status": "ok"
+ },
+ {
+  "id": "v340",
+  "en": "grandparents",
+  "de": "Großeltern",
+  "abschnitt": "Unit",
+  "seite": 26,
+  "thema": "Schule & Alltag",
+  "status": "ok"
+ },
+ {
+  "id": "v341",
+  "en": "talent show",
+  "de": "Talentwettbewerb",
+  "abschnitt": "Unit",
+  "seite": 26,
+  "thema": "Schule & Alltag",
+  "status": "ok"
+ },
+ {
+  "id": "v342",
+  "en": "to send",
+  "de": "schicken; senden",
+  "abschnitt": "Unit",
+  "seite": 26,
+  "thema": "Schule & Alltag",
+  "status": "ok",
+  "de_alt": [
+   "schicken",
+   "senden"
+  ]
+ },
+ {
+  "id": "v343",
+  "en": "food",
+  "de": "Essen; Lebensmittel",
+  "abschnitt": "Unit",
+  "seite": 26,
+  "thema": "Schule & Alltag",
+  "status": "ok",
+  "de_alt": [
+   "Essen",
+   "Lebensmittel"
+  ]
+ },
+ {
+  "id": "v344",
+  "en": "carrot",
+  "de": "Karotte; Möhre",
+  "abschnitt": "Unit",
+  "seite": 26,
+  "thema": "Schule & Alltag",
+  "status": "ok",
+  "de_alt": [
+   "Karotte",
+   "Möhre"
+  ]
+ },
+ {
+  "id": "v345",
+  "en": "pudding",
+  "de": "Pudding; Nachtisch",
+  "abschnitt": "Unit",
+  "seite": 26,
+  "thema": "Schule & Alltag",
+  "status": "ok",
+  "de_alt": [
+   "Pudding",
+   "Nachtisch"
+  ]
+ },
+ {
+  "id": "v346",
+  "en": "restaurant",
+  "de": "Restaurant; Gaststätte",
+  "abschnitt": "Unit",
+  "seite": 26,
+  "thema": "Schule & Alltag",
+  "status": "ok",
+  "de_alt": [
+   "Restaurant",
+   "Gaststätte"
+  ]
+ },
+ {
+  "id": "v347",
+  "en": "pocket money",
+  "de": "Taschengeld",
+  "abschnitt": "Unit",
+  "seite": 26,
+  "thema": "Schule & Alltag",
+  "status": "ok"
+ },
+ {
+  "id": "v348",
+  "en": "to use",
+  "de": "benutzen; verwenden; gebrauchen",
+  "abschnitt": "Unit",
+  "seite": 26,
+  "thema": "Schule & Alltag",
+  "status": "ok",
+  "de_alt": [
+   "benutzen",
+   "verwenden",
+   "gebrauchen"
+  ]
+ },
+ {
+  "id": "v349",
+  "en": "Here you are.",
+  "de": "Bitte schön.",
+  "abschnitt": "Unit",
+  "seite": 26,
+  "thema": "Schule & Alltag",
+  "status": "ok"
+ },
+ {
+  "id": "v350",
+  "en": "Be polite.",
+  "de": "Sei/Seid höflich.",
+  "abschnitt": "Unit",
+  "seite": 26,
+  "thema": "Schule & Alltag",
+  "status": "ok",
+  "de_alt": [
+   "Sei/Seid höflich.",
+   "Sei höflich.",
+   "Seid höflich."
+  ]
+ },
+ {
+  "id": "v351",
+  "en": "whose",
+  "de": "wessen",
+  "abschnitt": "Unit",
+  "seite": 26,
+  "thema": "Schule & Alltag",
+  "status": "ok"
+ },
+ {
+  "id": "v352",
+  "en": "German students are lucky.",
+  "de": "Deutsche Schüler haben Glück.",
+  "abschnitt": "Unit",
+  "seite": 26,
+  "thema": "Schule & Alltag",
+  "status": "ok"
+ },
+ {
+  "id": "v353",
+  "en": "lesson",
+  "de": "Unterrichtsstunde; Schulstunde; Unterricht",
+  "abschnitt": "Unit",
+  "seite": 26,
+  "thema": "Schule & Alltag",
+  "status": "ok",
+  "de_alt": [
+   "Unterrichtsstunde",
+   "Schulstunde",
+   "Unterricht"
+  ]
+ },
+ {
+  "id": "v354",
+  "en": "building",
+  "de": "Gebäude",
+  "abschnitt": "Unit",
+  "seite": 26,
+  "thema": "Schule & Alltag",
+  "status": "ok"
+ },
+ {
+  "id": "v355",
+  "en": "English",
+  "de": "Englisch",
+  "abschnitt": "School subjects",
+  "seite": 27,
+  "thema": "Schulfächer",
+  "status": "ok"
+ },
+ {
+  "id": "v356",
+  "en": "Geography",
+  "de": "Erdkunde",
+  "abschnitt": "School subjects",
+  "seite": 27,
+  "thema": "Schulfächer",
+  "status": "ok"
+ },
+ {
+  "id": "v357",
+  "en": "Maths",
+  "de": "Mathematik",
+  "abschnitt": "School subjects",
+  "seite": 27,
+  "thema": "Schulfächer",
+  "status": "ok"
+ },
+ {
+  "id": "v358",
+  "en": "Science",
+  "de": "Naturwissenschaften",
+  "abschnitt": "School subjects",
+  "seite": 27,
+  "thema": "Schulfächer",
+  "status": "ok"
+ },
+ {
+  "id": "v359",
+  "en": "Latin",
+  "de": "Latein",
+  "abschnitt": "School subjects",
+  "seite": 27,
+  "thema": "Schulfächer",
+  "status": "ok"
+ },
+ {
+  "id": "v360",
+  "en": "French",
+  "de": "Französisch",
+  "abschnitt": "School subjects",
+  "seite": 27,
+  "thema": "Schulfächer",
+  "status": "ok"
+ },
+ {
+  "id": "v361",
+  "en": "History",
+  "de": "Geschichte",
+  "abschnitt": "School subjects",
+  "seite": 27,
+  "thema": "Schulfächer",
+  "status": "ok"
+ },
+ {
+  "id": "v362",
+  "en": "PE (Physical Education)",
+  "de": "Sport",
+  "abschnitt": "School subjects",
+  "seite": 27,
+  "thema": "Schulfächer",
+  "status": "ok",
+  "en_alt": [
+   "PE",
+   "Physical Education"
+  ]
+ },
+ {
+  "id": "v363",
+  "en": "RE (Religious Education)",
+  "de": "Religion",
+  "abschnitt": "School subjects",
+  "seite": 27,
+  "thema": "Schulfächer",
+  "status": "ok",
+  "en_alt": [
+   "RE",
+   "Religious Education"
+  ]
+ },
+ {
+  "id": "v364",
+  "en": "to stare",
+  "de": "starren; anstarren",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 28,
+  "thema": "Don't stare",
+  "status": "ok",
+  "de_alt": [
+   "starren",
+   "anstarren"
+  ]
+ },
+ {
+  "id": "v365",
+  "en": "rude",
+  "de": "unhöflich; unverschämt",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 28,
+  "thema": "Don't stare",
+  "status": "ok",
+  "de_alt": [
+   "unhöflich",
+   "unverschämt"
+  ]
+ },
+ {
+  "id": "v366",
+  "en": "funny",
+  "de": "lustig; witzig",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 28,
+  "thema": "Don't stare",
+  "status": "ok",
+  "de_alt": [
+   "lustig",
+   "witzig"
+  ]
+ },
+ {
+  "id": "v367",
+  "en": "to sit",
+  "de": "sitzen",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 28,
+  "thema": "Don't stare",
+  "status": "ok"
+ },
+ {
+  "id": "v368",
+  "en": "lunch break",
+  "de": "Mittagspause",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 28,
+  "thema": "Don't stare",
+  "status": "ok"
+ },
+ {
+  "id": "v369",
+  "en": "them",
+  "de": "sie; ihnen",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 28,
+  "thema": "Don't stare",
+  "status": "ok",
+  "de_alt": [
+   "sie",
+   "ihnen"
+  ]
+ },
+ {
+  "id": "v370",
+  "en": "to forget",
+  "de": "vergessen",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 28,
+  "thema": "Don't stare",
+  "status": "ok"
+ },
+ {
+  "id": "v371",
+  "en": "to do",
+  "de": "machen; tun",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 28,
+  "thema": "Don't stare",
+  "status": "ok",
+  "de_alt": [
+   "machen",
+   "tun"
+  ]
+ },
+ {
+  "id": "v372",
+  "en": "fun",
+  "de": "lustig; witzig; fröhlich",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 28,
+  "thema": "Don't stare",
+  "status": "ok",
+  "de_alt": [
+   "lustig",
+   "witzig",
+   "fröhlich"
+  ]
+ },
+ {
+  "id": "v373",
+  "en": "into",
+  "de": "in; in ... hinein",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 28,
+  "thema": "Don't stare",
+  "status": "ok",
+  "de_alt": [
+   "in",
+   "in ... hinein"
+  ]
+ },
+ {
+  "id": "v374",
+  "en": "alone",
+  "de": "allein; ohne fremde Hilfe",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 28,
+  "thema": "Don't stare",
+  "status": "ok",
+  "de_alt": [
+   "allein",
+   "ohne fremde Hilfe"
+  ]
+ },
+ {
+  "id": "v375",
+  "en": "to bring",
+  "de": "bringen; mitbringen",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 28,
+  "thema": "Don't stare",
+  "status": "ok",
+  "de_alt": [
+   "bringen",
+   "mitbringen"
+  ]
+ },
+ {
+  "id": "v376",
+  "en": "to be late",
+  "de": "zu spät dran sein; zu spät kommen",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 28,
+  "thema": "Don't stare",
+  "status": "ok",
+  "de_alt": [
+   "zu spät dran sein",
+   "zu spät kommen"
+  ]
+ },
+ {
+  "id": "v377",
+  "en": "to be",
+  "de": "sein",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 28,
+  "thema": "Don't stare",
+  "status": "ok"
+ },
+ {
+  "id": "v378",
+  "en": "to wear",
+  "de": "anhaben; tragen (Kleidung)",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 29,
+  "thema": "Don't stare · mehr",
+  "status": "ok",
+  "de_alt": [
+   "anhaben",
+   "tragen (Kleidung)"
+  ]
+ },
+ {
+  "id": "v379",
+  "en": "to run",
+  "de": "rennen; laufen",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 29,
+  "thema": "Don't stare · mehr",
+  "status": "ok",
+  "de_alt": [
+   "rennen",
+   "laufen"
+  ]
+ },
+ {
+  "id": "v380",
+  "en": "homework",
+  "de": "Hausaufgabe(n)",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 29,
+  "thema": "Don't stare · mehr",
+  "status": "ok"
+ },
+ {
+  "id": "v381",
+  "en": "to look at",
+  "de": "anschauen; ansehen",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 29,
+  "thema": "Don't stare · mehr",
+  "status": "ok",
+  "de_alt": [
+   "anschauen",
+   "ansehen"
+  ]
+ },
+ {
+  "id": "v382",
+  "en": "when",
+  "de": "wenn; wann; als",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 29,
+  "thema": "Don't stare · mehr",
+  "status": "ok",
+  "de_alt": [
+   "wenn",
+   "wann",
+   "als"
+  ]
+ },
+ {
+  "id": "v383",
+  "en": "already",
+  "de": "schon; bereits",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 29,
+  "thema": "Don't stare · mehr",
+  "status": "ok",
+  "de_alt": [
+   "schon",
+   "bereits"
+  ]
+ },
+ {
+  "id": "v384",
+  "en": "to add",
+  "de": "hinzufügen; ergänzen",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 29,
+  "thema": "Don't stare · mehr",
+  "status": "ok",
+  "de_alt": [
+   "hinzufügen",
+   "ergänzen"
+  ]
+ },
+ {
+  "id": "v385",
+  "en": "chips",
+  "de": "Pommes frites",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 29,
+  "thema": "Don't stare · mehr",
+  "status": "ok"
+ },
+ {
+  "id": "v386",
+  "en": "end",
+  "de": "Ende; Schluss",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 29,
+  "thema": "Don't stare · mehr",
+  "status": "ok",
+  "de_alt": [
+   "Ende",
+   "Schluss"
+  ]
+ },
+ {
+  "id": "v387",
+  "en": "over there",
+  "de": "da drüben; dort drüben",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 29,
+  "thema": "Don't stare · mehr",
+  "status": "ok",
+  "de_alt": [
+   "da drüben",
+   "dort drüben"
+  ]
+ },
+ {
+  "id": "v388",
+  "en": "these",
+  "de": "diese (hier)",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 29,
+  "thema": "Don't stare · mehr",
+  "status": "ok"
+ },
+ {
+  "id": "v389",
+  "en": "those",
+  "de": "diese dort; jene",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 29,
+  "thema": "Don't stare · mehr",
+  "status": "ok",
+  "de_alt": [
+   "diese dort",
+   "jene"
+  ]
+ },
+ {
+  "id": "v390",
+  "en": "to find",
+  "de": "finden; herausfinden",
+  "abschnitt": "Station 2: Don't stare! It's rude.",
+  "seite": 29,
+  "thema": "Don't stare · mehr",
+  "status": "ok",
+  "de_alt": [
+   "finden",
+   "herausfinden"
+  ]
+ },
+ {
+  "id": "v391",
+  "en": "to practise",
+  "de": "üben; trainieren",
+  "abschnitt": "Skills: How to practise correct spelling",
+  "seite": 30,
+  "thema": "Rechtschreibung",
+  "status": "ok",
+  "de_alt": [
+   "üben",
+   "trainieren"
+  ]
+ },
+ {
+  "id": "v392",
+  "en": "spelling",
+  "de": "Rechtschreibung",
+  "abschnitt": "Skills: How to practise correct spelling",
+  "seite": 30,
+  "thema": "Rechtschreibung",
+  "status": "ok"
+ },
+ {
+  "id": "v393",
+  "en": "to need",
+  "de": "brauchen; benötigen",
+  "abschnitt": "Skills: How to practise correct spelling",
+  "seite": 30,
+  "thema": "Rechtschreibung",
+  "status": "ok",
+  "de_alt": [
+   "brauchen",
+   "benötigen"
+  ]
+ },
+ {
+  "id": "v394",
+  "en": "place",
+  "de": "Ort; Stelle; Platz",
+  "abschnitt": "Skills: How to practise correct spelling",
+  "seite": 30,
+  "thema": "Rechtschreibung",
+  "status": "ok",
+  "de_alt": [
+   "Ort",
+   "Stelle",
+   "Platz"
+  ]
+ },
+ {
+  "id": "v395",
+  "en": "first",
+  "de": "erste/-r/-s",
+  "abschnitt": "Skills: How to practise correct spelling",
+  "seite": 30,
+  "thema": "Rechtschreibung",
+  "status": "ok",
+  "de_alt": [
+   "erste/-r/-s",
+   "erste",
+   "erster",
+   "erstes"
+  ]
+ },
+ {
+  "id": "v396",
+  "en": "to learn",
+  "de": "lernen",
+  "abschnitt": "Skills: How to practise correct spelling",
+  "seite": 30,
+  "thema": "Rechtschreibung",
+  "status": "ok"
+ },
+ {
+  "id": "v397",
+  "en": "to play a trick (on)",
+  "de": "einen Streich spielen",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 31,
+  "thema": "Let's play a trick",
+  "status": "ok"
+ },
+ {
+  "id": "v398",
+  "en": "week",
+  "de": "Woche",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 31,
+  "thema": "Let's play a trick",
+  "status": "ok"
+ },
+ {
+  "id": "v399",
+  "en": "before",
+  "de": "vor (zeitlich); bevor",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 31,
+  "thema": "Let's play a trick",
+  "status": "ok",
+  "de_alt": [
+   "vor (zeitlich)",
+   "bevor"
+  ]
+ },
+ {
+  "id": "v400",
+  "en": "to work",
+  "de": "arbeiten",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 31,
+  "thema": "Let's play a trick",
+  "status": "ok"
+ },
+ {
+  "id": "v401",
+  "en": "pair",
+  "de": "Paar",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 31,
+  "thema": "Let's play a trick",
+  "status": "ok"
+ },
+ {
+  "id": "v402",
+  "en": "presentation",
+  "de": "Präsentation; Vortrag",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 31,
+  "thema": "Let's play a trick",
+  "status": "ok",
+  "de_alt": [
+   "Präsentation",
+   "Vortrag"
+  ]
+ },
+ {
+  "id": "v403",
+  "en": "recording",
+  "de": "Aufnahme; Aufzeichnung",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 31,
+  "thema": "Let's play a trick",
+  "status": "ok",
+  "de_alt": [
+   "Aufnahme",
+   "Aufzeichnung"
+  ]
+ },
+ {
+  "id": "v404",
+  "en": "poem",
+  "de": "Gedicht",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 31,
+  "thema": "Let's play a trick",
+  "status": "ok"
+ },
+ {
+  "id": "v405",
+  "en": "sure",
+  "de": "sicher",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 31,
+  "thema": "Let's play a trick",
+  "status": "ok"
+ },
+ {
+  "id": "v406",
+  "en": "voice",
+  "de": "Stimme",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 31,
+  "thema": "Let's play a trick",
+  "status": "ok"
+ },
+ {
+  "id": "v407",
+  "en": "next",
+  "de": "nächste/-r/-s; der/die Nächste(n)",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 31,
+  "thema": "Let's play a trick",
+  "status": "ok",
+  "de_alt": [
+   "nächste/-r/-s",
+   "nächste",
+   "nächster",
+   "nächstes",
+   "der/die Nächste(n)",
+   "der Nächste",
+   "die Nächste",
+   "der Nächsten",
+   "die Nächsten",
+   "Nächste",
+   "Nächsten"
+  ]
+ },
+ {
+  "id": "v408",
+  "en": "to be jealous (of)",
+  "de": "eifersüchtig sein (auf); neidisch sein (auf)",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 31,
+  "thema": "Let's play a trick",
+  "status": "ok",
+  "de_alt": [
+   "eifersüchtig sein (auf)",
+   "neidisch sein (auf)"
+  ]
+ },
+ {
+  "id": "v409",
+  "en": "popular",
+  "de": "beliebt; populär",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 31,
+  "thema": "Let's play a trick",
+  "status": "ok",
+  "de_alt": [
+   "beliebt",
+   "populär"
+  ]
+ },
+ {
+  "id": "v410",
+  "en": "king",
+  "de": "König",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 31,
+  "thema": "Let's play a trick",
+  "status": "ok"
+ },
+ {
+  "id": "v411",
+  "en": "class",
+  "de": "Klasse; Schulklasse",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 31,
+  "thema": "Let's play a trick",
+  "status": "ok",
+  "de_alt": [
+   "Klasse",
+   "Schulklasse"
+  ]
+ },
+ {
+  "id": "v412",
+  "en": "Come on!",
+  "de": "Komm schon!; Komm jetzt!",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 31,
+  "thema": "Let's play a trick",
+  "status": "ok",
+  "de_alt": [
+   "Komm schon!",
+   "Komm jetzt!"
+  ]
+ },
+ {
+  "id": "v413",
+  "en": "A few minutes later.",
+  "de": "Ein paar Minuten später",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 32,
+  "thema": "Let's play a trick · mehr",
+  "status": "ok"
+ },
+ {
+  "id": "v414",
+  "en": "I hear ...",
+  "de": "Ich habe gehört, dass ...",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 32,
+  "thema": "Let's play a trick · mehr",
+  "status": "ok",
+  "en_alt": [
+   "I hear"
+  ],
+  "de_alt": [
+   "Ich habe gehört, dass",
+   "Ich habe gehört dass"
+  ]
+ },
+ {
+  "id": "v415",
+  "en": "just",
+  "de": "gerade; nur; einfach",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 32,
+  "thema": "Let's play a trick · mehr",
+  "status": "ok",
+  "de_alt": [
+   "gerade",
+   "nur",
+   "einfach"
+  ]
+ },
+ {
+  "id": "v416",
+  "en": "joke",
+  "de": "Witz",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 32,
+  "thema": "Let's play a trick · mehr",
+  "status": "ok"
+ },
+ {
+  "id": "v417",
+  "en": "really",
+  "de": "wirklich",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 32,
+  "thema": "Let's play a trick · mehr",
+  "status": "ok"
+ },
+ {
+  "id": "v418",
+  "en": "much",
+  "de": "viel",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 32,
+  "thema": "Let's play a trick · mehr",
+  "status": "ok"
+ },
+ {
+  "id": "v419",
+  "en": "time",
+  "de": "Zeit",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 32,
+  "thema": "Let's play a trick · mehr",
+  "status": "ok"
+ },
+ {
+  "id": "v420",
+  "en": "to know",
+  "de": "kennen; wissen",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 32,
+  "thema": "Let's play a trick · mehr",
+  "status": "ok",
+  "de_alt": [
+   "kennen",
+   "wissen"
+  ]
+ },
+ {
+  "id": "v421",
+  "en": "It's your turn.",
+  "de": "Du bist dran.",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 32,
+  "thema": "Let's play a trick · mehr",
+  "status": "ok"
+ },
+ {
+  "id": "v422",
+  "en": "Stop it!",
+  "de": "Mach/Macht das aus!; Hör/Hört auf!",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 32,
+  "thema": "Let's play a trick · mehr",
+  "status": "ok",
+  "de_alt": [
+   "Mach/Macht das aus!",
+   "Mach das aus!",
+   "Macht das aus!",
+   "Hör/Hört auf!",
+   "Hör auf!",
+   "Hört auf!"
+  ]
+ },
+ {
+  "id": "v423",
+  "en": "to laugh",
+  "de": "lachen",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 32,
+  "thema": "Let's play a trick · mehr",
+  "status": "ok"
+ },
+ {
+  "id": "v424",
+  "en": "angry",
+  "de": "wütend; zornig; verärgert; böse",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 32,
+  "thema": "Let's play a trick · mehr",
+  "status": "ok",
+  "de_alt": [
+   "wütend",
+   "zornig",
+   "verärgert",
+   "böse"
+  ]
+ },
+ {
+  "id": "v425",
+  "en": "He's right.",
+  "de": "Er hat recht.",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 32,
+  "thema": "Let's play a trick · mehr",
+  "status": "ok"
+ },
+ {
+  "id": "v426",
+  "en": "to give",
+  "de": "geben; schenken",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 32,
+  "thema": "Let's play a trick · mehr",
+  "status": "ok",
+  "de_alt": [
+   "geben",
+   "schenken"
+  ]
+ },
+ {
+  "id": "v427",
+  "en": "to think",
+  "de": "denken; nachdenken",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 32,
+  "thema": "Let's play a trick · mehr",
+  "status": "ok",
+  "de_alt": [
+   "denken",
+   "nachdenken"
+  ]
+ },
+ {
+  "id": "v428",
+  "en": "to make trouble",
+  "de": "Ärger machen; in Schwierigkeiten bringen",
+  "abschnitt": "Story: Let's play a trick",
+  "seite": 32,
+  "thema": "Let's play a trick · mehr",
+  "status": "ok",
+  "de_alt": [
+   "Ärger machen",
+   "in Schwierigkeiten bringen"
+  ]
+ },
+ {
+  "id": "v429",
+  "en": "story; stories",
+  "de": "Story; Geschichte; Erzählung",
+  "abschnitt": "Check-out",
+  "seite": 33,
+  "thema": "Check-out",
+  "status": "ok",
+  "en_alt": [
+   "story",
+   "stories"
+  ],
+  "de_alt": [
+   "Story",
+   "Geschichte",
+   "Erzählung"
+  ]
+ },
+ {
+  "id": "v430",
+  "en": "because",
+  "de": "weil; da",
+  "abschnitt": "Check-out",
+  "seite": 33,
+  "thema": "Check-out",
+  "status": "ok",
+  "de_alt": [
+   "weil",
+   "da"
+  ]
  }
 ]

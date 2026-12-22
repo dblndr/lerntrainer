@@ -305,3 +305,127 @@ v303;go horse-riding;reiten gehen;Heft;23;Heftseite 6;ok
 v304;go skiing;Ski fahren gehen;Heft;23;Heftseite 6;ok
 v305;go snowboarding;Snowboard fahren gehen;Heft;23;Heftseite 6;ok
 v306;make music;Musik machen;Heft;23;Heftseite 6;ok
+v307;pen;Füller;Unit;24;Schulmaterial;ok
+v308;pencil;"Bleistift; Buntstift";Unit;24;Schulmaterial;ok
+v309;pencil-case;"Federmäppchen; Mäppchen";Unit;24;Schulmaterial;ok
+v310;exercise book;Übungsheft;Unit;24;Schulmaterial;ok
+v311;ruler;Lineal;Unit;24;Schulmaterial;ok
+v312;rubber;Radiergummi;Unit;24;Schulmaterial;ok
+v313;uniform;Uniform;Unit;24;Schulmaterial;ok
+v314;recording studio;"Aufnahmestudio; Tonstudio";Unit;24;Schulmaterial;ok
+v315;tutor;Klassenlehrer/-in;Unit;24;Schulmaterial;ok
+v316;classroom;Klassenzimmer;Unit;24;Schulmaterial;ok
+v317;classmate;"Klassenkamerad/-in; Mitschüler/-in";Unit;24;Schulmaterial;ok
+v318;to have got;"besitzen; haben";Unit;24;Schulmaterial;ok
+v319;question;Frage;Unit;24;Schulmaterial;ok
+v320;today;heute;Unit;24;Schulmaterial;ok
+v321;schoolbag;Schultasche;Unit;24;Schulmaterial;ok
+v322;tutor group;Klasse (in einer englischen Schule);Unit;24;Schulmaterial;ok
+v323;Good morning.;Guten Morgen.;Unit;25;In der Klasse;ok
+v324;everyone;"jeder; alle";Unit;25;In der Klasse;ok
+v325;student;"Schüler/-in; Student/-in";Unit;25;In der Klasse;ok
+v326;to call;nennen;Unit;25;In der Klasse;ok
+v327;him;"ihn; ihm";Unit;25;In der Klasse;ok
+v328;I like singing and dancing.;Ich singe und tanze gerne.;Unit;25;In der Klasse;ok
+v329;to sing;singen;Unit;25;In der Klasse;ok
+v330;to dance;tanzen;Unit;25;In der Klasse;ok
+v331;project;Projekt;Unit;25;In der Klasse;ok
+v332;well;"tja; nun";Unit;25;In der Klasse;ok
+v333;something;etwas;Unit;25;In der Klasse;ok
+v334;Wait and see!;Warte ab!;Unit;25;In der Klasse;ok
+v335;teacher;Lehrer/-in;Unit;25;In der Klasse;ok
+v336;board;Tafel;Unit;25;In der Klasse;ok
+v337;group;"Gruppe; Klasse";Unit;25;In der Klasse;ok
+v338;lots (of);"viel/-e; jede Menge";Unit;25;In der Klasse;ok
+v339;office;Büro;Unit;26;Schule & Alltag;ok
+v340;grandparents;Großeltern;Unit;26;Schule & Alltag;ok
+v341;talent show;Talentwettbewerb;Unit;26;Schule & Alltag;ok
+v342;to send;"schicken; senden";Unit;26;Schule & Alltag;ok
+v343;food;"Essen; Lebensmittel";Unit;26;Schule & Alltag;ok
+v344;carrot;"Karotte; Möhre";Unit;26;Schule & Alltag;ok
+v345;pudding;"Pudding; Nachtisch";Unit;26;Schule & Alltag;ok
+v346;restaurant;"Restaurant; Gaststätte";Unit;26;Schule & Alltag;ok
+v347;pocket money;Taschengeld;Unit;26;Schule & Alltag;ok
+v348;to use;"benutzen; verwenden; gebrauchen";Unit;26;Schule & Alltag;ok
+v349;Here you are.;Bitte schön.;Unit;26;Schule & Alltag;ok
+v350;Be polite.;Sei/Seid höflich.;Unit;26;Schule & Alltag;ok
+v351;whose;wessen;Unit;26;Schule & Alltag;ok
+v352;German students are lucky.;Deutsche Schüler haben Glück.;Unit;26;Schule & Alltag;ok
+v353;lesson;"Unterrichtsstunde; Schulstunde; Unterricht";Unit;26;Schule & Alltag;ok
+v354;building;Gebäude;Unit;26;Schule & Alltag;ok
+v355;English;Englisch;School subjects;27;Schulfächer;ok
+v356;Geography;Erdkunde;School subjects;27;Schulfächer;ok
+v357;Maths;Mathematik;School subjects;27;Schulfächer;ok
+v358;Science;Naturwissenschaften;School subjects;27;Schulfächer;ok
+v359;Latin;Latein;School subjects;27;Schulfächer;ok
+v360;French;Französisch;School subjects;27;Schulfächer;ok
+v361;History;Geschichte;School subjects;27;Schulfächer;ok
+v362;PE (Physical Education);Sport;School subjects;27;Schulfächer;ok
+v363;RE (Religious Education);Religion;School subjects;27;Schulfächer;ok
+v364;to stare;"starren; anstarren";Station 2: Don't stare! It's rude.;28;Don't stare;ok
+v365;rude;"unhöflich; unverschämt";Station 2: Don't stare! It's rude.;28;Don't stare;ok
+v366;funny;"lustig; witzig";Station 2: Don't stare! It's rude.;28;Don't stare;ok
+v367;to sit;sitzen;Station 2: Don't stare! It's rude.;28;Don't stare;ok
+v368;lunch break;Mittagspause;Station 2: Don't stare! It's rude.;28;Don't stare;ok
+v369;them;"sie; ihnen";Station 2: Don't stare! It's rude.;28;Don't stare;ok
+v370;to forget;vergessen;Station 2: Don't stare! It's rude.;28;Don't stare;ok
+v371;to do;"machen; tun";Station 2: Don't stare! It's rude.;28;Don't stare;ok
+v372;fun;"lustig; witzig; fröhlich";Station 2: Don't stare! It's rude.;28;Don't stare;ok
+v373;into;"in; in ... hinein";Station 2: Don't stare! It's rude.;28;Don't stare;ok
+v374;alone;"allein; ohne fremde Hilfe";Station 2: Don't stare! It's rude.;28;Don't stare;ok
+v375;to bring;"bringen; mitbringen";Station 2: Don't stare! It's rude.;28;Don't stare;ok
+v376;to be late;"zu spät dran sein; zu spät kommen";Station 2: Don't stare! It's rude.;28;Don't stare;ok
+v377;to be;sein;Station 2: Don't stare! It's rude.;28;Don't stare;ok
+v378;to wear;"anhaben; tragen (Kleidung)";Station 2: Don't stare! It's rude.;29;Don't stare · mehr;ok
+v379;to run;"rennen; laufen";Station 2: Don't stare! It's rude.;29;Don't stare · mehr;ok
+v380;homework;Hausaufgabe(n);Station 2: Don't stare! It's rude.;29;Don't stare · mehr;ok
+v381;to look at;"anschauen; ansehen";Station 2: Don't stare! It's rude.;29;Don't stare · mehr;ok
+v382;when;"wenn; wann; als";Station 2: Don't stare! It's rude.;29;Don't stare · mehr;ok
+v383;already;"schon; bereits";Station 2: Don't stare! It's rude.;29;Don't stare · mehr;ok
+v384;to add;"hinzufügen; ergänzen";Station 2: Don't stare! It's rude.;29;Don't stare · mehr;ok
+v385;chips;Pommes frites;Station 2: Don't stare! It's rude.;29;Don't stare · mehr;ok
+v386;end;"Ende; Schluss";Station 2: Don't stare! It's rude.;29;Don't stare · mehr;ok
+v387;over there;"da drüben; dort drüben";Station 2: Don't stare! It's rude.;29;Don't stare · mehr;ok
+v388;these;diese (hier);Station 2: Don't stare! It's rude.;29;Don't stare · mehr;ok
+v389;those;"diese dort; jene";Station 2: Don't stare! It's rude.;29;Don't stare · mehr;ok
+v390;to find;"finden; herausfinden";Station 2: Don't stare! It's rude.;29;Don't stare · mehr;ok
+v391;to practise;"üben; trainieren";Skills: How to practise correct spelling;30;Rechtschreibung;ok
+v392;spelling;Rechtschreibung;Skills: How to practise correct spelling;30;Rechtschreibung;ok
+v393;to need;"brauchen; benötigen";Skills: How to practise correct spelling;30;Rechtschreibung;ok
+v394;place;"Ort; Stelle; Platz";Skills: How to practise correct spelling;30;Rechtschreibung;ok
+v395;first;erste/-r/-s;Skills: How to practise correct spelling;30;Rechtschreibung;ok
+v396;to learn;lernen;Skills: How to practise correct spelling;30;Rechtschreibung;ok
+v397;to play a trick (on);einen Streich spielen;Story: Let's play a trick;31;Let's play a trick;ok
+v398;week;Woche;Story: Let's play a trick;31;Let's play a trick;ok
+v399;before;"vor (zeitlich); bevor";Story: Let's play a trick;31;Let's play a trick;ok
+v400;to work;arbeiten;Story: Let's play a trick;31;Let's play a trick;ok
+v401;pair;Paar;Story: Let's play a trick;31;Let's play a trick;ok
+v402;presentation;"Präsentation; Vortrag";Story: Let's play a trick;31;Let's play a trick;ok
+v403;recording;"Aufnahme; Aufzeichnung";Story: Let's play a trick;31;Let's play a trick;ok
+v404;poem;Gedicht;Story: Let's play a trick;31;Let's play a trick;ok
+v405;sure;sicher;Story: Let's play a trick;31;Let's play a trick;ok
+v406;voice;Stimme;Story: Let's play a trick;31;Let's play a trick;ok
+v407;next;"nächste/-r/-s; der/die Nächste(n)";Story: Let's play a trick;31;Let's play a trick;ok
+v408;to be jealous (of);"eifersüchtig sein (auf); neidisch sein (auf)";Story: Let's play a trick;31;Let's play a trick;ok
+v409;popular;"beliebt; populär";Story: Let's play a trick;31;Let's play a trick;ok
+v410;king;König;Story: Let's play a trick;31;Let's play a trick;ok
+v411;class;"Klasse; Schulklasse";Story: Let's play a trick;31;Let's play a trick;ok
+v412;Come on!;"Komm schon!; Komm jetzt!";Story: Let's play a trick;31;Let's play a trick;ok
+v413;A few minutes later.;Ein paar Minuten später;Story: Let's play a trick;32;Let's play a trick · mehr;ok
+v414;I hear ...;"Ich habe gehört, dass ...";Story: Let's play a trick;32;Let's play a trick · mehr;ok
+v415;just;"gerade; nur; einfach";Story: Let's play a trick;32;Let's play a trick · mehr;ok
+v416;joke;Witz;Story: Let's play a trick;32;Let's play a trick · mehr;ok
+v417;really;wirklich;Story: Let's play a trick;32;Let's play a trick · mehr;ok
+v418;much;viel;Story: Let's play a trick;32;Let's play a trick · mehr;ok
+v419;time;Zeit;Story: Let's play a trick;32;Let's play a trick · mehr;ok
+v420;to know;"kennen; wissen";Story: Let's play a trick;32;Let's play a trick · mehr;ok
+v421;It's your turn.;Du bist dran.;Story: Let's play a trick;32;Let's play a trick · mehr;ok
+v422;Stop it!;"Mach/Macht das aus!; Hör/Hört auf!";Story: Let's play a trick;32;Let's play a trick · mehr;ok
+v423;to laugh;lachen;Story: Let's play a trick;32;Let's play a trick · mehr;ok
+v424;angry;"wütend; zornig; verärgert; böse";Story: Let's play a trick;32;Let's play a trick · mehr;ok
+v425;He's right.;Er hat recht.;Story: Let's play a trick;32;Let's play a trick · mehr;ok
+v426;to give;"geben; schenken";Story: Let's play a trick;32;Let's play a trick · mehr;ok
+v427;to think;"denken; nachdenken";Story: Let's play a trick;32;Let's play a trick · mehr;ok
+v428;to make trouble;"Ärger machen; in Schwierigkeiten bringen";Story: Let's play a trick;32;Let's play a trick · mehr;ok
+v429;"story; stories";"Story; Geschichte; Erzählung";Check-out;33;Check-out;ok
+v430;because;"weil; da";Check-out;33;Check-out;ok
